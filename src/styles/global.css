@@ -1,6 +1,6 @@
 /*
- * Structural styles shared by every design. Colours, fonts, and decoration
- * live in theme.css — that's the file each design branch swaps out.
+ * Structural styles: layout, typography scale, buttons, forms, and prose.
+ * Colours, fonts, and decoration live in theme.css.
  */
 
 *,
