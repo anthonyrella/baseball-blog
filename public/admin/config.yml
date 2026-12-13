@@ -3,7 +3,7 @@
 
 backend:
   name: github
-  repo: OWNER/REPO # TODO: set to the GitHub repo, e.g. anthonyrella/tales-from-the-ballpark
+  repo: anthonyrella/baseball-blog
   branch: main
   base_url: https://sveltia-cms-auth.SUBDOMAIN.workers.dev # TODO: URL of the sveltia-cms-auth Worker
   commit_messages:
