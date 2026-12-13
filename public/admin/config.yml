@@ -5,7 +5,7 @@ backend:
   name: github
   repo: anthonyrella/baseball-blog
   branch: main
-  base_url: https://sveltia-cms-auth.SUBDOMAIN.workers.dev # TODO: URL of the sveltia-cms-auth Worker
+  base_url: https://sveltia-cms-auth.anthonyrella.workers.dev # Login helper Worker (sveltia-cms-auth)
   commit_messages:
     create: 'Add {{collection}} “{{slug}}”'
     update: 'Update {{collection}} “{{slug}}”'
