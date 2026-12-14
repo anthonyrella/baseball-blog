@@ -29,8 +29,9 @@ export const CATEGORIES = {
 export type CategoryKey = keyof typeof CATEGORIES;
 
 // Reader questions are emailed to Mike via Web3Forms (free, no server needed).
-// Get a key at https://web3forms.com using Mike's email address, then paste it here.
+// The access key is public by design. The recipient address is set in the form's
+// settings at app.web3forms.com, not here.
 export const ASK_FORM = {
 	endpoint: 'https://api.web3forms.com/submit',
-	accessKey: 'REPLACE_WITH_WEB3FORMS_ACCESS_KEY',
+	accessKey: '4241f12a-213f-459f-b0f2-25783c875858',
 };
