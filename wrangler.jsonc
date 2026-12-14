@@ -10,4 +10,8 @@
 	},
 	// Required for preview builds of non-production branches (npx wrangler preview).
 	"previews": {},
+	// The site's domain (registered through Cloudflare Registrar on this account).
+	"routes": [{ "pattern": "talesfromtheballpark.com", "custom_domain": true }],
+	// Keep the workers.dev address too. Listing routes would otherwise switch it off on the next deploy.
+	"workers_dev": true,
 }
