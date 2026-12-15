@@ -8,6 +8,9 @@ export const SITE = {
 		'The baseball writing of Michael Janacek, author of "Fields of Glory: Tales from the Diamond" — essays, stories, book news, and reader questions.',
 	author: 'Michael Janacek',
 	authorShort: 'Mike',
+	// Picture shown when a page without its own photo is shared (Facebook, texts, etc.).
+	// For now this is the favicon as a square PNG; it can be swapped for a designed card later.
+	shareImage: '/images/share-default.png',
 };
 
 export const NAV = [

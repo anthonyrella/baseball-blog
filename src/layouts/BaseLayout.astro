@@ -14,6 +14,8 @@ interface Props {
 }
 
 const { title, description = SITE.description, image, type = 'website' } = Astro.props;
+// Pages with their own photo share it as a large picture; the rest use the site default.
+const shareImage = image || SITE.shareImage;
 const pageTitle = title ? `${title} · ${SITE.title}` : `${SITE.title} — ${SITE.tagline}`;
 const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 ---
@@ -40,7 +42,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
 		<meta property="og:url" content={canonicalURL} />
 		<meta property="og:title" content={title ?? SITE.title} />
 		<meta property="og:description" content={description} />
-		{image && <meta property="og:image" content={new URL(image, Astro.site)} />}
+		<meta property="og:image" content={new URL(shareImage, Astro.site)} />
 		<meta name="twitter:card" content={image ? 'summary_large_image' : 'summary'} />
 	</head>
 	<body>

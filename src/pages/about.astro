@@ -7,7 +7,7 @@ const { title, intro, photo } = page.data;
 const { Content } = await render(page);
 ---
 
-<BaseLayout title={title} description={intro}>
+<BaseLayout title={title} description={intro} image={photo || undefined}>
 	<section class="section">
 		<div class="narrow">
 			<p class="eyebrow">The author</p>
