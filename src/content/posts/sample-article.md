@@ -6,7 +6,7 @@ pubDate: 2026-12-20
 heroImage: ''
 heroAlt: ''
 tags:
-  - Sample
+  - Jimmie Foxx
 featured: false
 draft: false
 ---
@@ -35,7 +35,7 @@ Foxx finished the day 6-for-9 with three home runs, two singles, a double, and e
 
 Articles can be broken into sections with headings like the one above, and can include **bold text**, _italics_, links, and photos.
 
-> Quotes from players, managers, or historical sources can be set apart like this.
+> When Neil Armstrong took the first step on the moon in 1969, NASA scientists were puzzled by an unidentified white object. Lefty Gomez, upon hearing about the event, remarked, “I knew immediately what it was. It was a home run ball hit off me in 1937 by Jimmie Foxx.”
 
 ## Another section
 
