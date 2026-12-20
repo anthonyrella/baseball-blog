@@ -2,13 +2,13 @@
 title: The Game Evolves
 description: With a history dating back 150 years, baseball has a story to tell and one to hear. We will highlight the truly amazing athletic feats, career moments, and team triumphs during that time.
 category: thoughts
-pubDate: 2026-08-28
+pubDate: 2026-12-20
 heroImage: ''
 heroAlt: ''
 tags:
   - History
-featured: true
-draft: true
+featured: false
+draft: false
 ---
 
 With a history spanning 150 years, baseball has undergone numerous transitions. Plagued by unsupervised scheduling, unruly players, a single dominant team, and a total lack of authority, the National Association of Professional Base Ball Players (NA) floundered, laying the groundwork for William Hulbert to secretly begin forming a new league, recruiting some teams from the NA and others from new cities. The National League was officially established on February 2, 1876, with eight charter members and rules of participation.
