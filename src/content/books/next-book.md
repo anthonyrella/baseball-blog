@@ -1,10 +1,15 @@
 ---
-title: "Next Book"
-subtitle: "Title to be announced"
-status: coming-soon
+title: Fields of Glory
+subtitle: Tales from the Ballpark Volume II
+status: published
+cover: /images/uploads/f of glory vol2.png
+amazonUrl: ''
+releaseDate: 2026-11-10
 order: 3
 ---
 
-*Placeholder — Mike to share details on upcoming books.*
+In Fields of Glory: Volume II, our journey through baseball’s storied halls continues with a fresh lineup of unforgettable characters and legendary moments. We revisit the remarkable career of Lefty O’Doul, who—like the Babe—began on the mound before finding his true greatness at the plate. We spend time with Larry Doby, the Jackie Robinson of the American League, and dive into the Gashouse Gang’s wild spirit, the thunder of Murderers’ Row, and the Portland Mavericks’ renegade charm.
 
-Another collection of tales is in the works. Follow the Book News section for updates.
+The game’s great eccentrics and innovators return to the spotlight: the hilarious Mr. Baseball, Bob Uecker; the ever-creative Bill Veeck, champion of the little guy; Bill Klem, the father of modern umpiring; and Eddie Waitkus, whose real-life story inspired The Natural. We revisit the Toronto Blue Jays’ first game and relive the drama of the 1967 World Series between the Cardinals and the Red Sox.
+
+These are just a few of the tales awaiting readers in Fields of Glory: Volume II—a celebration of baseball’s characters, its chaos, and its enduring magic.
