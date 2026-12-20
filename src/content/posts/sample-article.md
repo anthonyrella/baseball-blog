@@ -33,10 +33,12 @@ Foxx finished the day 6-for-9 with three home runs, two singles, a double, and e
 
 ## A section heading
 
-Articles can be broken into sections with headings like the one above, and can include **bold text**, _italics_, links, and photos.
+ When Neil Armstrong took the first step on the moon in 1969, NASA scientists were puzzled by an unidentified white object. Lefty Gomez, upon hearing about the event, remarked, “I knew immediately what it was. It was a home run ball hit off me in 1937 by Jimmie Foxx.”
 
 > When Neil Armstrong took the first step on the moon in 1969, NASA scientists were puzzled by an unidentified white object. Lefty Gomez, upon hearing about the event, remarked, “I knew immediately what it was. It was a home run ball hit off me in 1937 by Jimmie Foxx.”
 
 ## Another section
 
-The article continues here. Mike will replace all of this text with his own writing.
+**Boo Ted**
+
+A month after his 40th birthday, Ted Williams is having a tough year at the plate. After striking out in a game against Washington, he throws his bat in disgust, and it hits the forehead of a 60-year-old woman in the stands. The woman is the housekeeper for Red Sox general manager Joe Cronin. She is sent to the hospital and released the next day. The fans turn on Williams, booing him heartily when he returns to the outfield—just another example of the warm relationship between the Splendid Splinter and the Red Sox fans.
