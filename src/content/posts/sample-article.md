@@ -1,18 +1,39 @@
 ---
-title: "Sample Article"
-description: "A placeholder for one of Mike's articles. Mike will provide the title, summary, and full text."
-pubDate: 2026-09-10
+title: The Game of My Life
+description: Every athlete experiences days when nothing goes right, but then there are those rare moments when everything clicks and the extraordinary becomes possible. These are the performances that define careers, stay with players for a lifetime, and live on in the memories and stories fans love to retell.
 category: articles
-tags: ["Sample"]
+pubDate: 2026-12-20
+heroImage: ''
+heroAlt: ''
+tags:
+  - Sample
+featured: false
+draft: false
 ---
 
-*Sample article — Mike will provide this article.*
+**Game of My Life**
 
-This is where an article will appear. Articles are longer pieces about players, teams, and moments from baseball history.
+There are days in every athlete’s career when nothing works—when the swing feels heavy, the ball finds every glove, and you can’t buy a break no matter how hard you try. But then there are the other days. The rare ones. The days when your game rises above the ordinary and you discover, almost to your own surprise, that you can do the impossible.
+
+These are the moments that define a career. The games that seem touched by something beyond routine skill or luck. Performances that players carry with pride for the rest of their lives, and that fans retell with a smile in those “you remember that game” conversations that never grow old.
+
+**Jimmie Foxx July 10, 1932**
+
+When the Philadelphia Athletics arrived in Cleveland on July 10, 1932, they were running on fumes. Four consecutive doubleheaders had drained Connie Mack’s pitching staff to the point that only two arms made the trip: Lew Krausse and Eddie Rommel. Krausse started but lasted just one inning. That left the rest of the afternoon—and whatever came after—to 34-year-old Rommel, a veteran in the final months of his major-league career.
+
+The game erupted into a slugfest immediately. Philadelphia scored twice in the top of the first, but the Indians answered with three in the bottom half. Jimmie Foxx set the tone early with an RBI single in the opening frame, then launched a home run in the third and another in the seventh. Still, the A’s trailed by a run entering the ninth. Foxx stepped up again, drilling a two-run double to give Philadelphia a brief 8–7 lead—brief because Rommel, already deep into his emergency marathon, surrendered the tying run in the bottom of the inning.
+
+From there, the game drifted into baseball’s twilight zone.
+
+In the top of the sixteenth, Foxx struck again, belting a two-run homer—his third of the day—to put the A’s ahead. But Cleveland refused to quit, scoring twice in the bottom half to tie the game. By then, the Indians were piling up hits at a record pace, and Rommel, pitching on sheer will, was absorbing them.
+
+Finally, in the eighteenth inning with two outs, Foxx singled to left for his sixth hit of the game. Eric McNair followed with a double, scoring Jimmie and giving Philadelphia its latest—and last—lead. Rommel, battered but unbroken, retired the Indians in the bottom of the inning, sealing an 18–17 victory.
+
+Foxx finished the day 6-for-9 with three home runs, two singles, a double, and eight runs batted in—marking one of baseball's greatest single-game offensive performances. The Indians, despite setting an American League record with 33 hits, somehow lost. Rommel, meanwhile, set a modern record by allowing 29 hits and 39 baserunners in his 17-innings of relief. Improbably, it was his final major-league win.
 
 ## A section heading
 
-Articles can be broken into sections with headings like the one above, and can include **bold text**, *italics*, links, and photos.
+Articles can be broken into sections with headings like the one above, and can include **bold text**, _italics_, links, and photos.
 
 > Quotes from players, managers, or historical sources can be set apart like this.
 
