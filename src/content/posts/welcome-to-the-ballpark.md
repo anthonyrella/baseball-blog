@@ -1,9 +1,19 @@
 ---
-title: "Welcome to the Ballpark"
-description: "A new home for my stories, book news, and conversations about the game I love."
-pubDate: 2026-08-15
+title: Welcome to the Ballpark
+description: |-
+  Fields of Glory Volume II is now out, in paperback and e book.
+  Lefty Gomez: 'An American Icon' is now available in paperback.
+  Jimmie Foxx: 'The Beast' has been released available in papeback.
+  Stan Musial 'Baseball's Perfect Knight' will be released before year end.
 category: book-news
-tags: ["Fields of Glory", "Announcements"]
+pubDate: 2026-12-17
+heroImage: /images/uploads/lefty_gomez_cover.jpg
+heroAlt: ''
+tags:
+  - Fields of Glory
+  - Announcements
+featured: true
+draft: false
 ---
 
 *Sample post — this shows how a book update will look. Mike will replace it with his own writing.*
