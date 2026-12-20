@@ -5,7 +5,7 @@ description: |-
   Lefty Gomez: 'An American Icon' is now available in paperback.
   Jimmie Foxx: 'The Beast' has been released available in papeback.
   Stan Musial 'Baseball's Perfect Knight' will be released before year end.
-category: book-news
+category: thoughts
 pubDate: 2026-12-17
 heroImage: /images/uploads/lefty_gomez_cover.jpg
 heroAlt: ''
