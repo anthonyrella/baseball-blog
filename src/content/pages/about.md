@@ -1,7 +1,7 @@
 ---
-title: "About Mike"
-intro: "Writer, storyteller, and lifelong fan of the game."
-photo: ""
+title: About Mike
+intro: Writer, storyteller, and lifelong fan of the game.
+photo: /images/uploads/5c495031-8318-4436-af5f-06ed31b08942.jpg
 ---
 
 *Placeholder bio — Mike to provide his own words and a photo.*
