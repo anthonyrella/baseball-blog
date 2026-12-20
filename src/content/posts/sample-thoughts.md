@@ -1,7 +1,7 @@
 ---
 title: The Game Evolves
 description: With a history dating back 150 years, baseball has a story to tell and one to hear. We will highlight the truly amazing athletic feats, career moments, and team triumphs during that time.
-category: thoughts
+category: stories
 pubDate: 2026-12-20
 heroImage: ''
 heroAlt: ''
