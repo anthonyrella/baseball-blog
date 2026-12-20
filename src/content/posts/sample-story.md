@@ -1,72 +1,33 @@
 ---
-title: Lightning Strikes
-description: Imagine, for a moment, being struck by lightning. Then! Rising from the ground and finishing the game.
+title: The Natural
+description: Eddie Waitkus was the natural, an All-Star player, a war hero, and a victim of attempted murder; his story may have been the inspiration for the movie, 'The Natural, ' with Robert Redford.
 category: stories
 pubDate: 2026-12-20
 heroImage: ''
 heroAlt: ''
 tags:
-  - Sample
+  - 1940's
+  - Phillies
 featured: true
 draft: false
 ---
 
-**_Lightning Strikes_**
-
-When I came across this story, I was amazed. It's one of the most bizarre events in Major League history. Ray Caldwell toiled in the big leagues for the New York Highlanders, Boston Red Sox, and Cleveland Indians and was considered one of the era's elite pitchers; only his drinking and off-field behavior stood in the way of greatness.
-
-Ray was one of seventeen spitball pitchers permitted to continue throwing the spitter after it was outlawed in 1920.  
-
-In 1910, Ray began his professional career with the McKeesport Tubers in the Ohio-Pennsylvania League, where he recorded eighteen (18) wins. He signed with the New York Highlanders in September. In his rookie season with the Highlanders, Ray went 14-14 and posted a 3.35 ERA. He also played 11 games in the outfield and was used as a pinch hitter on several occasions, batting a respectable .273. In his best year, 1914, with the newly named Yankees, Caldwell went 17-9 with a 1.94 ERA on a team that won 70 and lost 84, finishing seventh in the eight-team American League. Despite his outstanding year, his drinking problems and poor attitude led to several run-ins with his manager, Frank Chance. 
-
-By 1918, his numerous injuries and persistent alcohol problems contributed to his failing to complete the season. After being drafted, he left the Yankees in August to join a shipbuilding firm to avoid military service. Because the Yankees had not given him his release, they decided to rid themselves of their troublesome pitcher and traded him to the Red Sox.
-
-With the Red Sox in 1919, Caldwell roomed with Babe Ruth, and the pair developed a propensity for misbehavior. The Red Sox cut Caldwell in August. A few weeks later, Tris Speaker, the manager of the Cleveland Indians, offered him an unusual contract to control his behavior. The contract stated that on game days when Caldwell pitched, he would go out and get drunk afterward.
-
-Caldwell was perplexed, looking at the contract. "You left out one word, Tris," Caldwell said, looking at the document. "Where it says I've got to get drunk after every game, the word ‘not’ has been left out. It should read that I'm not to get drunk."
-
-Speaker smiled. "No, it says that you are to get drunk."
-
-Speaker then explained a very specific regimen Caldwell was to follow each week. He'd pitch and then perform his mandated drinking duties on game days. Caldwell could skip the ballpark the next day and sleep off his hangover. But two days later, Speaker wanted him at the ballpark early to run as many wind sprints as the manager deemed necessary. Three days after every start, Caldwell was to throw batting practice. Pitch, drink, sleep, run, BP, rinse, and repeat.
-
-Historians believe Speaker, a true innovator as both a player and a manager, thought Caldwell's talent was worth the unusual risk and that by giving him a free pass for a day of unrestrained drinking, Caldwell might be able to stay on track for the other three days of a pitching cycle.
-
-Caldwell shrugged. "OK, I'll sign," he said.1
-
-Caldwell's first appearance with the Indians was on August 24, 1919. Ray Caldwell took the mound against the Philadelphia Athletics. It was a hot day, with 20,000 fans eager to see him in action. The crowd cheered when he took the mound, and as the game progressed, the cheers grew louder as Caldwell showed he had his A-game. He threw a devastating fastball and a tremendous curveball, and his out pitch was his spitball, considered the best in the League. The A’s managed only four hits and one walk through the first eight innings.
-
-That’s when things begin to get interesting. Off the cold waters of Lake Erie, clouds started to move in, and the skies opened up. Hoping to get the game in before the rain came, the Indians took the field in the top of the ninth, and Caldwell got two quick outs. The wind was blowing, and rain started to fall; a flash exploded across the infield, followed by a loud boom. The lightning strike knocked some of the players down, and seconds later, eight Indian fielders were looking around, stunned; the ninth player, pitcher Ray Caldwell, was lying unconscious on the ground, arms spread out, smoke rising from his chest. The lightning strike had been a direct hit. The players rushed to the mound but were afraid to touch him.
-
-As his teammates try to determine whether he is dead, Caldwell begins to moan, crawls to his knees, and then works himself to his feet. Teammates offer to help him off the field, but Ray is insistent.
-
-“I have one more out to get. Caldwell looks at Chapman and says, "Give me the danged ball and turn me toward the plate.”
-
-On his first pitch, A’s shortstop Dugan hits a ground ball to third and is thrown out at first, ending the game. Caldwell pitches a complete game. In a post-game interview with the Cleveland Plain Dealer, Caldwell says, “Felt like somebody came up with a board and hit me on top of the head and knocked me down.”2
-
-"Caldwell was one of the best pitchers who ever lived, but he was one of those characters who kept a manager in constant worry. If he had possessed a sense of responsibility and balance, Ray Caldwell would have gone down in history as one of the greatest pitchers."3
-
-In 1920, during his first full season with the Indians, Caldwell posted a 20-10 record with a 3.86 ERA. The Indians won the World Series that year. The following year, in his final Major League season, he pitched primarily in relief. His reputation preceded him, and despite his ability to get batters out, no team wanted to risk signing him. Caldwell bounced around the minor leagues for a few years before retiring from baseball.
-
-After retiring, he bought a farm with his fourth wife and died in August 1967 at age 79. During his career, Ray was an exceptional hitter for a pitcher. His career average was .248, with eight home runs and 114 RBIs. He also played outfield and first base.
+**'The Natural'**
  
-Sources and Citations
+I’ve watched _The Natural_, starring Robert Redford, more times than I can count, but I only recently learned the film may trace its roots to a real-life incident that unfolded on June 14, 1949.
 
-1. Lewis, Franklin, ”The Cleveland Indians.” G.P. Putnam’s Sons, January 1, 1949.
+Edward Waitkus was born on September 14, 1919, to Lithuanian parents who met on a ship en route to America. He was educated in East Cambridge, Massachusetts, and began playing baseball at nearby Cambridge Field. Eddie was a right-handed pitcher. When his father bought him a first baseman’s glove, he didn’t want to disappoint him by saying it was the wrong glove for the wrong hand. Instead, he taught himself to throw left-handed. In high school, young Eddie was a star baseball player and hit .600 in his senior year. He made every scholastic team in the Boston area. He was an honor student and graduated 6th out of 600 in his class. After school, he played in the Suburban Twilight League, then moved on to the Maine League. The Yankees showed interest, but the Cubs outbid them and signed Waitkus for a $2,500 bonus. Named to the All-Star team in the Three-I League, he was then sent by the Cubs to the Texas League.
 
-2. The Incredible Story of the MLB pitcher who Survived a Lightning Strike to finish a game.
+After spring training, he made his debut on April 15, 1941, appearing in 12 games before being sent down. The following year, he played in the Pacific Coast League. When the Cubs were looking to bring him back up in 1943, he was drafted into the Army. After basic training, Eddie was deployed to New Guinea, where he served as a machine gunner on assault missions. Waitkus was a war hero, earning four Bronze Stars, four overseas bars, and numerous other ribbons and stars. Returning to the Cubs for spring training in 1946, he made the team and hit .304, finishing 13th in the MVP voting. He was named Rookie of the Year by the Chicago chapter of the Baseball Writers Association of America. Traded to the Phillies in 1948, he was hitting .306 at the beginning of June and leading the All-Star vote for first basemen.
 
-3. Miller Huggins. San Francisco Chronicle. March 14, 1924
+Ruth Ann Steinhagen, a nineteen-year-old typist, became obsessed with Eddie after seeing him play in 1946. When he joined the Phillies, she decided to kill him. Later, in court, she testified, "I used to go to all the ball games to watch him. We used to wait for them to come out of the clubhouse after the game, and all the time I was watching, I was building in my mind that idea of killing him.”
 
-ESPN.com, August 24, 2021.
+When the Phillies came to town for a Series with the Cubs in June 1949, Steinhagen booked a room at the Edgewater Beach Hotel. The visitors stayed there. She used the alias Ruth Ann Burns. She left a note at the front desk asking Waitkus to come to her room about an urgent matter. Another version says a bellboy delivered the note to his room. Waitkus believed the note was from a friend of Ruth Ann Burns, since he knew some people by that name. When he arrived at the room, Steinhagen shot him in the chest with a .22 Remington rifle. The bullet pierced his lung, missed his heart and ribs, and lodged in the muscle near his spine. After the shooting, Steinhagen called the front desk, and staff sent help. They found her holding his head in her lap. They took him to Illinois Masonic Hospital. Eddie underwent several operations and spent a month in the hospital. Steinhagen was diagnosed with schizophrenia and sentenced to a mental hospital.
 
-## A section heading
+Returning to the Phillies in 1950, Eddie was part of the ‘Whiz Kids,’ as they came to be known, and was a popular teammate. “With Waitkus on first, you don’t have to waste any time aiming the ball before you throw; you just let it fly. You know that if it’s in the right general direction, Eddie will come up with it.” Granny Hammer, Shortstop, Philadelphia Phillies.
 
-Stories can be broken into sections with headings like the one above, and can include **bold text**, _italics_, links, and photos.
+Despite a good season — hitting .284 and scoring 102 runs — Eddie began to decline as the season progressed. He started smoking again and drinking to cope with his depression and inability to sleep. The Phillies won the National League pennant but dropped the World Series to the Yankees. He had four hits in fifteen at-bats. After the season ended, he underwent tests and was found to be anemic. Sold to the Baltimore Orioles in 1954, he was released by the Orioles in midseason 1955 and subsequently re-signed with the Phillies. He had 30 hits in 107 at-bats, including a home run in his last Major League game. Released after the season, he retired.
 
-> A memorable quote can be set apart like this.
+As a rookie, he was nicknamed 'the Natural.' Bernard Malamud’s 1952 novel 'The Natural' features Roy Hobbs, a fictional baseball player who is shot by an obsessed woman in a hotel, mirroring Waitkus’s real-life experience.
 
-## Another section
-
-The story continues here. Mike will replace all of this text with his own writing.
-
-The post marked "Feature on home page" in the editor appears in the large featured spot at the top of the home page.
+After his career ended, Eddie was diagnosed with post-traumatic stress disorder, likely stemming from his wartime experiences. He struggled with insomnia, anxiety, depression, and avoidance. His drinking worsened as he self-medicated, ultimately costing him his marriage. In 1969, Philadelphia fans named him the city's greatest first baseman. Despite this, Eddie felt persistently ill, with a chronic cough and low energy. He was hospitalized in August 1972 and diagnosed with pneumonia. After biopsies, he learned he had esophageal cancer. He died on September 16, 1972, at the age of 53. An autopsy later revealed lung cancer. Always steady, a great teammate, and a fan favorite, Eddie rebounded after his career was derailed twice—first by the war, then by the shooting. His story is tragic, yet it also reflects a man who overcame great odds to succeed.
