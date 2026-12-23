@@ -1,6 +1,6 @@
 ---
 title: Mike
-intro: Writer, storyteller, and lifelong fan of the game.
+intro: Lifelong baseball fan, writer, and proud grandfather
 photo: /images/uploads/5c495031-8318-4436-af5f-06ed31b08942.jpg
 ---
 
