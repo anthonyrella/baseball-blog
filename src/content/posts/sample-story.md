@@ -1,7 +1,7 @@
 ---
 title: The Natural
 description: Eddie Waitkus was the natural, an All-Star player, a war hero, and a victim of attempted murder; his story may have been the inspiration for the movie, 'The Natural, ' with Robert Redford.
-category: stories
+category: articles
 pubDate: 2026-12-20
 heroImage: ''
 heroAlt: ''
