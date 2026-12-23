@@ -5,6 +5,11 @@ import { CATEGORIES, type CategoryKey } from './site.config';
 
 const categoryKeys = Object.keys(CATEGORIES) as [CategoryKey, ...CategoryKey[]];
 
+// The /admin editor saves an optional field left blank as '' instead of leaving it out.
+// Treat '' as "not set" so a blank Amazon link or date doesn't fail the build.
+const blankAsUnset = <T extends z.ZodType>(schema: T) =>
+	z.preprocess((value) => (value === '' ? undefined : value), schema.optional());
+
 // Images are plain paths (e.g. /images/uploads/photo.jpg) so the /admin editor can upload them.
 const posts = defineCollection({
 	loader: glob({ base: './src/content/posts', pattern: '**/*.md' }),
@@ -29,8 +34,8 @@ const books = defineCollection({
 		subtitle: z.string().optional(),
 		status: z.enum(['published', 'coming-soon']),
 		cover: z.string().optional(),
-		amazonUrl: z.url().optional(),
-		releaseDate: z.coerce.date().optional(),
+		amazonUrl: blankAsUnset(z.url()),
+		releaseDate: blankAsUnset(z.coerce.date()),
 		order: z.number().default(0),
 	}),
 });
