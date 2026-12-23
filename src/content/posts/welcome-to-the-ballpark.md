@@ -11,7 +11,6 @@ heroImage: /images/uploads/lefty_gomez_cover.jpg
 heroAlt: ''
 tags:
   - Fields of Glory
-  - Announcements
 featured: true
 draft: false
 ---
