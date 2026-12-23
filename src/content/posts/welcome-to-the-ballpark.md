@@ -16,15 +16,13 @@ featured: true
 draft: false
 ---
 
-*Sample post — this shows how a book update will look. Mike will replace it with his own writing.*
-
 Welcome! This site is the new home for everything I write about baseball — the heroes, the oddities, and the moments that made us fall in love with the game.
 
 Here you'll find:
 
 - **Stories** from the ballpark, old and new
 - **Articles** about the players and teams that shaped the game
-- **Book news**, including updates on *Fields of Glory: Tales from the Diamond*, *Wild, Weird, Wacky, and Unusual Tales from the Ballpark*, and what's coming next
+- **Book news**, including updates on _Fields of Glory: Tales from the Diamond_, _Wild, Weird, Wacky, and Unusual Tales from the Ballpark_, and what's coming next
 - A **Q&A** section where you can send me your questions
 
 Pull up a seat in the bleachers. I'm glad you're here.
