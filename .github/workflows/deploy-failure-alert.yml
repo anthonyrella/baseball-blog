@@ -1,0 +1,46 @@
+# Emails the repo owner when Cloudflare fails to build or deploy main.
+# GitHub doesn't send its own failure emails for Cloudflare's check, so this opens an issue
+# assigned to the owner, and GitHub emails them about the assignment.
+# GitHub only runs check_run workflows from the default branch, so this file must be on main.
+name: Deploy failure alert
+
+on:
+  check_run:
+    types: [completed]
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  alert:
+    if: >-
+      github.event.check_run.check_suite.head_branch == 'main' &&
+      (github.event.check_run.conclusion == 'failure' || github.event.check_run.conclusion == 'timed_out')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Open an issue assigned to the owner
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SHA: ${{ github.event.check_run.head_sha }}
+          CHECK_NAME: ${{ github.event.check_run.name }}
+          BUILD_URL: ${{ github.event.check_run.details_url || github.event.check_run.html_url }}
+        run: |
+          commit=$(gh api "repos/$GITHUB_REPOSITORY/commits/$SHA" \
+            --jq '"\(.commit.message | split("\n")[0]) (by \(.commit.author.name))"') \
+            || commit="commit ${SHA:0:7}"
+
+          gh issue create \
+            --repo "$GITHUB_REPOSITORY" \
+            --assignee "$GITHUB_REPOSITORY_OWNER" \
+            --title "Website deploy failed: $commit" \
+            --body-file - <<EOF
+          Cloudflare's check **$CHECK_NAME** failed for $commit on \`main\`.
+
+          The live site is unchanged. It still shows the last version that deployed successfully.
+
+          - Build log: $BUILD_URL
+          - Commit: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/commit/$SHA
+
+          Close this issue once a later deploy succeeds.
+          EOF
