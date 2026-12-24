@@ -3,7 +3,7 @@ title: Lefty Gomez
 subtitle: An American Icon
 status: published
 cover: /images/uploads/lefty_gomez_cover.jpg
-amazonUrl: 'Amazon.com: Lefty Gomez: An American Icon: 9798182229401: janacek, michael: Books'
+amazonUrl: https://www.amazon.com/gp/product/B0HWR6XLPG/ref=ewc_pr_img_2?smid=A1Y53T3O3Q25L8&th=1
 releaseDate: 2025-12-15
 order: 4
 ---
