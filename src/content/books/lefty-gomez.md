@@ -3,7 +3,7 @@ title: Lefty Gomez
 subtitle: An American Icon
 status: published
 cover: /images/uploads/lefty_gomez_cover.jpg
-amazonUrl: https://www.amazon.com/gp/product/B0HWR6XLPG/ref=ewc_pr_img_2?smid=A1Y53T3O3Q25L8&th=1
+amazonUrl: https://www.amazon.ca/Lefty-Gomez-American-michael-janacek/dp/B0HWR6XLPG/?_encoding=UTF8&pd_rd_w=7e7pN&content-id=amzn1.sym.c2c6bafb-a389-4d58-b0ce-8f64f434cf34&pf_rd_p=c2c6bafb-a389-4d58-b0ce-8f64f434cf34&pf_rd_r=136-6803542-3396926&pd_rd_wg=877e7&pd_rd_r=437e6ce9-b576-4534-8d8c-a532680a5539&th=1.
 releaseDate: 2025-12-15
 order: 4
 ---
