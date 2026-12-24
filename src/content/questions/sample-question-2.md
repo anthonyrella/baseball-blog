@@ -1,7 +1,8 @@
 ---
-question: "Another sample question?"
-askedBy: "Sample reader"
+question: question
+askedBy: from
 pubDate: 2026-09-02
+draft: false
 ---
 
 *Sample answer — Mike will answer reader questions here.*
