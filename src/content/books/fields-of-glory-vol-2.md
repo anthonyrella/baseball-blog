@@ -3,7 +3,7 @@ title: Fields of Glory Vol 2
 subtitle: Tales from the Diamond
 status: published
 cover: /images/uploads/pasted-image-1798052064271.png
-amazonUrl: ''
+amazonUrl: https://www.amazon.com/dp/B0HR73PHMP?th=1
 releaseDate: 2026-12-23
 order: 1
 ---
