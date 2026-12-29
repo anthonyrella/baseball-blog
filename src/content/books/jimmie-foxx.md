@@ -3,7 +3,7 @@ title: Jimmie Foxx
 subtitle: The Beast
 status: published
 cover: /images/uploads/FOXX COVER.png
-amazonUrl: 'Jimmie Foxx: The Beast (Baseball Heroes from the Past): Janacek, Michael: 9798153854175: Amazon.com: Books'
+amazonUrl: https://www.amazon.ca/dp/B0HWTDWT1R?th=1
 releaseDate: 2026-12-20
 order: 5
 ---
